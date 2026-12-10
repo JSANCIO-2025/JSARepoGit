@@ -3,4 +3,8 @@ public class App {
         System.out.println("=== SISTEMA CORE v1.0 ===");
         System.out.println("MÓDULO REGISTRO: Registro de usuarios activo.");
     }
+
+        System.out.println("MÓDULO MÉTRICAS: Telemetría activa.");
+    } 
 }
+
